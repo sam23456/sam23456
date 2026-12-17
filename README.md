@@ -23,26 +23,6 @@ I build **AI-powered automation and self-healing systems** for data pipelines, r
 
 ---
 
-## 📈 GitHub Stats
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=sam23456&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165"/>
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sam23456&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="165"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sam23456&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🚀 Pinned Projects
 
 <table>
